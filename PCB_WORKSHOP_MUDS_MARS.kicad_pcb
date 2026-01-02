@@ -11880,6 +11880,17 @@
 		(layer "F.SilkS")
 		(uuid "5971a155-f2cb-4a2e-b8aa-8c7ef548fb7b")
 	)
+	(gr_arc
+		(start 150 78)
+		(mid 150.16896 75.652316)
+		(end 152.119211 74.33448)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "71da2ff9-6c93-4f79-bc64-c744afc7511f")
+	)
 	(gr_line
 		(start 180.848 118.618)
 		(end 181.61 117.856)
@@ -11899,6 +11910,17 @@
 		)
 		(layer "F.SilkS")
 		(uuid "80eadbd1-fec6-48da-a3c5-4c579783a676")
+	)
+	(gr_arc
+		(start 152.119211 74.33448)
+		(mid 155.105861 77.677853)
+		(end 150.868622 79.142103)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "93f48689-d555-49e9-8030-8938666024a8")
 	)
 	(gr_line
 		(start 187.198 137.668)
@@ -12898,6 +12920,18 @@
 		(at 179.832 114.554 90)
 		(layer "F.SilkS")
 		(uuid "6ac2de3a-8a49-42f0-a967-fe391835c9b2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "udit was here \n"
+		(at 147 87 0)
+		(layer "F.SilkS")
+		(uuid "7574509b-9eae-43de-873c-db040ab20a6a")
 		(effects
 			(font
 				(size 1 1)
