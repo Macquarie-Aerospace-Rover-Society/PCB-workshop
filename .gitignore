@@ -1,0 +1,20 @@
+# KiCAD non-src files
+*lck
+*backups
+*-bak
+*.bak
+out/
+
+
+# KiCAD transient files
+\#*\#
+*-cache*
+fp-info-cache
+*kicad_prl
+*-rescue.lib
+*~
+
+
+# Local project settings
+*.kicad_prl
+*.pro.user
